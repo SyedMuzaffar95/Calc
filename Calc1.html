@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Calculator</title>
+    <link type="text/css" rel="stylesheet" href="./Calc1.css"></link>
+</head>
+<body>
+    <div class="header"><h1>Basic Calculator</h1></div>
+    <div class="section">
+    <div class="container">
+    <input type="number"  id="num1" placeholder="Enter a number">
+    <select id="operator">
+    <option value="+">+</option>
+    <option value="-">-</option>
+    <option value="*">*</option>
+    <option value="/">/</option>
+    </select>
+
+    <input type="number"  id="num2" placeholder="Enter a number">
+    <button onclick="calculate()">Result</button>
+    <h3 id="result"></h3>
+
+    </div>
+    </div>
+
+    <div class="footer" style="background-color: beige;">
+      &copy;-Basic Calculator by Syed Muzaffar
+    </div>
+    <script src="./Calc1.js"></script>
+</body>
+</html>
